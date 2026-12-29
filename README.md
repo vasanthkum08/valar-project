@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Tech HRMS — Multi-Branch Workforce System (`MD → HR → Developer`)
 
 A responsive, role-based Human Resource Management System built with a **3-tier hierarchy (`MD → HR → Developer`)** across 10 branches and **strict `branch_id` shop-only isolation**.
@@ -26,3 +27,6 @@ npm run dev
 ```
 - Frontend: `http://localhost:5173`
 - API: `http://localhost:5000`
+=======
+# valar-project
+>>>>>>> 5cce37c8f993fe500ceb5830c64e30799b0447ff
